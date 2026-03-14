@@ -1,0 +1,153 @@
+body{
+font-family:Arial;
+margin:0;
+background:#cdc8c8;
+}
+
+/* HEADER */
+
+header{
+background:#746d6d;
+color:rgb(23, 13, 13);
+text-align:center;
+padding:15px;
+}
+
+nav a{
+color:rgb(13, 11, 11);
+margin:15px;
+text-decoration:none;
+font-size:18px;
+}
+
+nav a:hover{
+color:rgb(88, 1, 1);
+}
+
+/* HERO */
+
+.hero{
+background:url("https://media.umbraco.io/suzuki-gb/1igp5jjo/7_hayabusa-m6-sport-bike-desktop.jpg?width=1220&format=webp");
+background-size:cover;
+background-position:center;
+height:300px;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+text-align:center;
+}
+
+.hero-text{
+background:rgba(0,0,0,0.6);
+padding:30px;
+border-radius:50px;
+}
+
+/* TITLE */
+
+.title{
+text-align:center;
+margin-top:30px;
+}
+
+/* BIKE GRID */
+
+.bike-container{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+padding:40px;
+}
+
+/* BIKE CARD */
+
+.bike-box{
+background:white;
+border-radius:10px;
+overflow:hidden;
+text-align:center;
+cursor:pointer;
+box-shadow:0 4px 15px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.bike-box:hover{
+transform:translateY(-5px);
+}
+
+.bike-box img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.price{
+color:red;
+font-weight:bold;
+}
+
+/* ABOUT PAGE */
+
+.about-section{
+padding:30px;
+max-width:900px;
+margin:auto;
+line-height:1.7;
+}
+
+/* CONTACT */
+
+.contact-section{
+text-align:center;
+padding:30px;
+}
+
+input, textarea{
+padding:10px;
+width:250px;
+border:1px solid #ccc;
+}
+
+button{
+padding:10px 20px;
+background:black;
+color:white;
+border:none;
+}
+
+/* FOOTER */
+
+footer{
+background:#746d6d;
+color:rgb(16, 14, 14);
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width:768px){
+
+.bike-container{
+grid-template-columns:1fr;
+}
+
+.hero{
+height:200px;
+}
+
+}
+.ducati{
+    padding: 50px;
+    background-color: #d0cbcb;
+}
+.BMW{
+    padding: 50px;
+    background-color: #d0cbcb;
+}
+.hayabusa{
+    padding: 50px;
+    background-color: #d0cbcb;
+}
